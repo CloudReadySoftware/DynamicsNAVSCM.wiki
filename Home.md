@@ -38,10 +38,10 @@ Also note that the ZIP file is the DVD ZIP file from Microsoft. It needs to cont
 An example workspace settings could look something like this:
 ```
 {
-    "dynamicsnav.zip": "<Location to the ZIP file from Microsoft>",
-    "dynamicsnav.solutionName": "<Your solutionname>",
-    "dynamicsnav.remotedbname": "<DB name on the remote SQL Server>",
-    "dynamicsnav.solutionVersion": "<Version of your current solution>",
-    "dynamicsnav.remotedbinstance": "<Remote SQL Server's computername>"
+    "dynamicsnav.zip": "C:\\temp\\NAV.10.0.16996.DK.DVD.zip",
+    "dynamicsnav.solutionName": "EXAMPLE",
+    "dynamicsnav.remotedbname": "EXAMPLE-SOLUTION",
+    "dynamicsnav.solutionVersion": "1.0.0",
+    "dynamicsnav.remotedbinstance": "SQLSERVER"
 }
 ```
