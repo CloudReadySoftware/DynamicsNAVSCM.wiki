@@ -7,6 +7,11 @@ Welcome to the DynamicsNAVSCM wiki!
 
 # Requirements
 
+Codepage 437
+Short Date format mm/dd/yyyy
+Time format hh:mm:ss tt
+
+
 
 
 I would recommend your settings looks like this:
