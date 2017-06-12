@@ -42,6 +42,6 @@ An example workspace settings could look something like this:
     "dynamicsnav.solutionName": "EXAMPLE",
     "dynamicsnav.remotedbname": "EXAMPLE-SOLUTION",
     "dynamicsnav.solutionVersion": "1.0.0",
-    "dynamicsnav.remotedbinstance": "SQLSERVER"
+    "dynamicsnav.remotedbinstance": "HOSTNAME-SQLSERVER"
 }
 ```
