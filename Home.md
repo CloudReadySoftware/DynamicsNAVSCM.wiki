@@ -12,7 +12,7 @@ These settings needs to be present in your workspace settings:
 The rest of the settings can either be specified in your user settings or in your workspace settings.
 
 I would recommend your settings looks like this:
-User settings:
+User settings (Located in `%APPDATA%\Code\User\settings.json`):
 ```
 {
     "dynamicsnav.licensefile": "<Location to .flf license file>", 
@@ -20,7 +20,7 @@ User settings:
 }
 ```
 
-Workspace settings:
+Workspace settings (Located in `<your workspace>/.vscode/settings.json`):
 ```
 {
     "dynamicsnav.zip": "<Location to the ZIP file from Microsoft>",
