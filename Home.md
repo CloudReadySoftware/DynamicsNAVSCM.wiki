@@ -7,7 +7,8 @@ Welcome to the DynamicsNAVSCM wiki!
 
 # Requirements
 
-Codepage 437
+## [Codepage](https://github.com/CloudReadySoftware/DynamicsNAVSCM/wiki/Codepage)
+
 Short Date format mm/dd/yyyy
 Time format hh:mm:ss tt
 
