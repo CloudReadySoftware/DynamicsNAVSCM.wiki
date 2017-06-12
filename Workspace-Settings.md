@@ -9,9 +9,11 @@ Workspace settings (Located in `<your workspace>/.vscode/settings.json`):
 }
 ```
 
+"dynamicsnav.zip" & "dynamics.solutionName" are mandatory.
+
 Please note that `\` in JSON needs to be escaped. So `C:\temp\license.flf` becomes `C:\\temp\\license.flf` in your settings.
 
-Also note that the ZIP file is the DVD ZIP file from Microsoft. It needs to contain the `setup.exe` in the root of the ZIP file.
+Also note that the ZIP file is the DVD ZIP file from Microsoft. It needs to contain the `setup.exe` in the root of the ZIP file. This file is currently stored as a zip file inside the CU releases coming from Microsoft.
 
 An example workspace settings could look something like this:
 ```
