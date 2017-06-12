@@ -1,7 +1,7 @@
 Welcome to the DynamicsNAVSCM wiki!
 
 # Getting the extension to work.
-## Settings
+## [Settings](https://github.com/CloudReadySoftware/DynamicsNAVSCM/wiki/Settings)
 ## User Settings
 ### Workspace Settings
 
